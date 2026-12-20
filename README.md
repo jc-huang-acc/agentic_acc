@@ -1,1 +1,1 @@
-agentic AI techniques for accounting students
+面向会计学生的 AI Agent 技术
