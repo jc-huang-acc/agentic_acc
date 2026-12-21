@@ -1,0 +1,4 @@
+interface:
+  display_name: "上市公司财务数据"
+  short_description: "取 A 股上市公司三张财务报表，并留下取数与勾稽痕迹"
+  default_prompt: "Use $fin-stmt to fetch the three financial statements for 600550 and 000625 into D:/data/fin, and record anything that could not be fetched."
